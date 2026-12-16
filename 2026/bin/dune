@@ -1,6 +1,6 @@
 (executables
-  (public_names day01)
-  (names day01)
+  (public_names day01 day02)
+  (names day01 day02)
   (libraries core advent fmt re angstrom)
   (preprocess
     (pps ppx_deriving.show ppx_deriving.ord ppx_deriving.eq ppx_sexp_conv)))
