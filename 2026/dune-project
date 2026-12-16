@@ -1,0 +1,9 @@
+(lang dune 3.23)
+
+(name p2026)
+
+(generate_opam_files true)
+
+(package
+  (name p2026)
+  (depends ocaml dune))
